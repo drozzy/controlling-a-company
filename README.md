@@ -4,6 +4,8 @@ Andriy Drozdyuk · December 2026
 
 **[Read the paper (PDF)](controlling-a-company.pdf)**
 
+**[Read it as an article on AWS Builder Center](https://builder.aws.com/content/3NFkPIoONx6zRyHDYXK03dLTQIO/controlling-a-company-from-control-theory-first-principles-to-business-practice)**
+
 ## Summary
 
 A company can be run as a feedback loop. The paper explains that loop
